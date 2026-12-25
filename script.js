@@ -1,17 +1,15 @@
 
-const params = new URLSearchParams(location.search);
-const recipient = document.body.dataset.recipient || params.get('to') || 'Teacher';
+const recipient = document.body.dataset.recipient || "Teacher";
 
-document.getElementById('recipient').textContent = recipient;
+const giftButton = document.getElementById("openGift");
+const introPanel = document.getElementById("introPanel");
+const greeting = document.getElementById("greeting");
 
-document.getElementById('intro').textContent =
-  `Dear ${recipient}, a little Christmas surprise has been prepared just for you.`;
-
-document.getElementById('openGift').addEventListener('click', () => {
-  document.getElementById('introPanel').classList.add('hidden');
-  document.getElementById('greeting').classList.remove('hidden');
-  document.getElementById('greeting').scrollIntoView({
-    behavior: 'smooth',
-    block: 'center'
+giftButton.addEventListener("click", () => {
+  introPanel.classList.add("hidden");
+  greeting.classList.remove("hidden");
+  greeting.scrollIntoView({
+    behavior: "smooth",
+    block: "center"
   });
 });
