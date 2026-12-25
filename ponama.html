@@ -1,36 +1,89 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>A Christmas Surprise</title><link rel="stylesheet" href="style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Christmas Surprise - Shashi Sir</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body data-recipient="Ponama Ma'am">
+<body data-recipient="Shashi Sir">
+
 <div class="snow"></div>
+
 <main>
 <section class="panel" id="introPanel">
   <div class="kicker">A little festive surprise • 2026</div>
-  <h1>Something special<br>is waiting for you</h1>
-  <p class="subtitle" id="intro">Dear Ponama Ma'am, a little Christmas surprise has been prepared just for you.</p>
-  <button class="gift-button" id="openGift" aria-label="Open your Christmas gift">
-    <div class="gift"><div class="bow"></div><div class="lid"></div><div class="box"></div></div>
+
+  <h1>Something Special<br>Is Waiting For You</h1>
+
+  <p class="subtitle" id="intro">
+    Dear Shashi Sir, a little Christmas surprise has been prepared just for you.
+  </p>
+
+  <button class="gift-button" id="openGift">
+    <div class="gift">
+      <div class="bow"></div>
+      <div class="lid"></div>
+      <div class="box"></div>
+    </div>
     <span class="kicker">Tap the gift to unwrap</span>
   </button>
-  <div><button class="action" id="openGiftFallback" onclick="document.getElementById('openGift').click()">Unwrap your surprise ✨</button></div>
+
+  <div>
+    <button class="action" onclick="document.getElementById('openGift').click()">
+      Unwrap Your Surprise ✨
+    </button>
+  </div>
 </section>
+
 <section class="panel hidden" id="greeting">
   <div class="kicker">A message made just for you</div>
+
   <div class="card">
     <div class="ornament">✦ ❄ ✦</div>
-    <h2>Dear Ponama Ma'am,</h2>
-    <p>May this Christmas fill your heart with peace, your days with happiness, and your life with countless blessings.</p>
-    <p>Thank you for your guidance, kindness and the knowledge you share. Your encouragement makes a difference, and it is truly appreciated.</p>
+
+    <h2>Dear Shashi Sir,</h2>
+
+    <p>
+      May this Christmas bring you endless happiness,
+      peace, good health and beautiful moments
+      with your loved ones.
+    </p>
+
+    <p>
+      Thank you for sharing your knowledge,
+      guidance and encouragement. Your efforts
+      inspire students to learn, grow and aim higher.
+    </p>
+
     <div class="merry">Merry Christmas!</div>
-    <p>Wishing you and your family good health, joy, love and a wonderful year ahead.</p>
+
+    <p>
+      May the coming year bring you new opportunities,
+      success and countless reasons to smile.
+    </p>
+
     <div class="ornament">❄ ✦ ❄</div>
   </div>
-  <div class="signature">WITH WARM WISHES · YOUR STUDENT &lt;/&gt; ♡</div>
-  <div class="small">Made with a little code and a lot of Christmas spirit.</div>
+
+  <div class="signature">
+    With Love &amp; Warm Wishes,<br>
+    <span style="font-size:28px;color:#9fe7ff;font-family:Georgia,serif;">
+      Shaun ♡
+    </span>
+    <br>
+    <span style="font-size:11px;letter-spacing:2px;">
+      MADE WITH ❤️ AND A LITTLE BIT OF CODE
+    </span>
+  </div>
+
+  <div class="small">
+    A little Christmas magic, made specially for you.
+  </div>
 </section>
 </main>
+
 <script src="script.js"></script>
-</body></html>
+</body>
+</html>
