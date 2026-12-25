@@ -4,39 +4,84 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Merry Christmas, Rishika!</title>
+  <title>Christmas Surprise - Rishika</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body data-recipient="Rishika">
 
-  <div class="container">
-    <div id="introPanel">
-      <h1>🎄 Merry Christmas, Rishika! 🎄</h1>
-      <p>A little Christmas surprise is waiting for you...</p>
-      <button id="openGift">Open Your Surprise 🎁</button>
-    </div>
+<div class="snow"></div>
 
-    <div id="greeting" class="hidden">
-      <h1>Merry Christmas, Rishika! ❤️</h1>
-      <p>
-        May this beautiful season fill your heart with endless happiness,
-        your home with laughter, and your life with countless blessings.
-      </p>
-      <p>
-        May every dream you hold close find its way to reality,
-        and may the coming year bring you beautiful memories,
-        new opportunities and a thousand reasons to smile.
-      </p>
-      <p>
-        Keep shining, keep smiling, and never stop being the wonderful
-        person you are. Wishing you a Christmas filled with love,
-        peace and magic!
-      </p>
-      <h3>With Love & Warm Wishes,</h3>
-      <h2>Shaun ♡</h2>
+<main>
+<section class="panel" id="introPanel">
+  <div class="kicker">A little festive surprise • 2026</div>
+
+  <h1>Something Special<br>Is Waiting For You</h1>
+
+  <p class="subtitle">
+    Dear Rishika, a little Christmas surprise has been prepared just for you.
+  </p>
+
+  <button class="gift-button" id="openGift">
+    <div class="gift">
+      <div class="bow"></div>
+      <div class="lid"></div>
+      <div class="box"></div>
     </div>
+    <span class="kicker">Tap the gift to unwrap</span>
+  </button>
+
+  <div>
+    <button class="action" onclick="document.getElementById('openGift').click()">
+      Unwrap Your Surprise ✨
+    </button>
+  </div>
+</section>
+
+<section class="panel hidden" id="greeting">
+  <div class="kicker">A message made just for you</div>
+
+  <div class="card">
+    <div class="ornament">✦ ❄ ✦</div>
+
+    <h2>Dear Rishika,</h2>
+
+    <p>
+      May this Christmas fill your heart with happiness,
+      your days with laughter, and your life with beautiful blessings.
+    </p>
+
+    <p>
+      May all your dreams come closer to reality,
+      and may every new day bring you something wonderful.
+    </p>
+
+    <div class="merry">Merry Christmas!</div>
+
+    <p>
+      Keep smiling, keep shining, and may you always
+      be surrounded by love, warmth and happiness.
+    </p>
+
+    <div class="ornament">❄ ✦ ❄</div>
   </div>
 
-  <script src="script.js"></script>
+  <div class="signature">
+    With Love &amp; Warm Wishes,<br>
+    <span style="font-size:28px;color:#9fe7ff;font-family:Georgia,serif;">
+      Shaun ♡
+    </span>
+    <br>
+    <span style="font-size:11px;letter-spacing:2px;">
+      MADE WITH ❤️ AND A LITTLE BIT OF CODE
+    </span>
+  </div>
+
+  <div class="small">
+    A little Christmas magic, made specially for you.
+  </div>
+</section>
+</main>
+
+<script src="script.js"></script>
 </body>
 </html>
