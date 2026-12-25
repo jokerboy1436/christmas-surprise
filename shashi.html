@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A Christmas Surprise</title><link rel="stylesheet" href="style.css">
+</head>
+<body data-recipient="Shashi Sir">
+<div class="snow"></div>
+<main>
+<section class="panel" id="introPanel">
+  <div class="kicker">A little festive surprise • 2026</div>
+  <h1>Something special<br>is waiting for you</h1>
+  <p class="subtitle" id="intro">Dear Shashi Sir, a little Christmas surprise has been prepared just for you.</p>
+  <button class="gift-button" id="openGift" aria-label="Open your Christmas gift">
+    <div class="gift"><div class="bow"></div><div class="lid"></div><div class="box"></div></div>
+    <span class="kicker">Tap the gift to unwrap</span>
+  </button>
+  <div><button class="action" id="openGiftFallback" onclick="document.getElementById('openGift').click()">Unwrap your surprise ✨</button></div>
+</section>
+<section class="panel hidden" id="greeting">
+  <div class="kicker">A message made just for you</div>
+  <div class="card">
+    <div class="ornament">✦ ❄ ✦</div>
+    <h2>Dear Shashi Sir,</h2>
+    <p>May this Christmas fill your heart with peace, your days with happiness, and your life with countless blessings.</p>
+    <p>Thank you for your guidance, kindness and the knowledge you share. Your encouragement makes a difference, and it is truly appreciated.</p>
+    <div class="merry">Merry Christmas!</div>
+    <p>Wishing you and your family good health, joy, love and a wonderful year ahead.</p>
+    <div class="ornament">❄ ✦ ❄</div>
+  </div>
+  <div class="signature">WITH WARM WISHES · YOUR STUDENT &lt;/&gt; ♡</div>
+  <div class="small">Made with a little code and a lot of Christmas spirit.</div>
+</section>
+</main>
+<script src="script.js"></script>
+</body></html>
